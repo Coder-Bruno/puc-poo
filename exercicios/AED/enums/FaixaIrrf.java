@@ -8,7 +8,7 @@ public enum FaixaIrrf {
     FAIXA_1(new BigDecimal("2826.65"), new BigDecimal("0.075"), new BigDecimal("169.44")),
     FAIXA_2(new BigDecimal("3751.05"), new BigDecimal("0.15"),  new BigDecimal("381.44")),
     FAIXA_3(new BigDecimal("4664.68"), new BigDecimal("0.225"), new BigDecimal("662.77")),
-    FAIXA_4(null,                      new BigDecimal("0.275"), new BigDecimal("896.00"));
+FAIXA_4(null,new BigDecimal("0.275"), new BigDecimal("896.00"));
 
     private final BigDecimal limiteMaximo;
     private final BigDecimal aliquota;

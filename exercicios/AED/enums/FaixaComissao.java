@@ -7,7 +7,7 @@ public enum FaixaComissao {
     FAIXA_1(new BigDecimal("2000.00"), new BigDecimal("0.01")),
     FAIXA_2(new BigDecimal("4000.00"), new BigDecimal("0.02")),
     FAIXA_3(new BigDecimal("6000.00"), new BigDecimal("0.03")),
-    FAIXA_4(new BigDecimal("4000.00"), new BigDecimal("0.04")),
+    FAIXA_4(new BigDecimal("8000.00"), new BigDecimal("0.04")),
     FAIXA_5(null, new BigDecimal("0.05"));
 
     private final BigDecimal limiteMaximo;
